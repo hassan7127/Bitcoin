@@ -1,0 +1,102 @@
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 70px;
+}
+
+nav ul{
+    display: flex;
+    color: white;
+    gap: 43px;
+    list-style: none;
+    cursor: pointer;
+}
+.home-li{
+    color: rgb(136, 136, 239);
+    font-size: large;
+}
+.nav-right{
+    display: flex;
+  gap: 22px;
+}
+
+.nav hr{
+    width: 100%;
+    color: white;
+}
+
+.nav-btn{
+    width: 100px;
+    height: 42px;
+    border-radius: 22px;
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-img{
+  padding-left: 6px;
+}
+
+.nav-right select{
+    width: 70px;
+    height: 42px;
+    border-radius: 12px;
+    border: 2px solid white;
+    text-align: center;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    font-weight: bolder;
+}
+
+.nav-right select option{
+    color: black;
+}
+
+
+/* Media queries */
+@media screen and (max-width: 1024px) {
+    nav ul {
+        gap: 20px;
+    }
+    
+    .nav-right {
+        gap: 15px;
+    }
+    
+    .nav-btn {
+        width: 90px;
+        font-size: 14px;
+    }
+    
+    .nav-right select {
+        width: 60px;
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        height: auto;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    
+    .nav-right {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .nav-btn, .nav-right select {
+        width: 100%;
+        max-width: 200px;
+        height: 40px;
+    }
+}
